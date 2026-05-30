@@ -1,0 +1,3 @@
+cloudapp.jumpingcrab.com {
+    reverse_proxy webapp:3000
+}
